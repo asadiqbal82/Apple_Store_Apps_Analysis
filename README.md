@@ -6,7 +6,10 @@ A small Python project where I look at apps from the Apple App Store and answer 
 Mobile App Store (7200 apps) from Kaggle:
 https://www.kaggle.com/datasets/ramamet4/app-store-apple-data-set-10k-apps
 
-I used the file `AppleStore.csv`. The data is not in this repository. Please download it from the Kaggle link above.
+I used the file `AppleStore.csv`. It is also in this repository.
+
+`AppleStore.csv` is from the Kaggle dataset above by Ramanathan Perumal.
+The data is under the GPL 2 license. My code is under Apache 2.0.
 
 ## Questions I answered
 1. How many apps are there, and how many are free?
@@ -85,7 +88,7 @@ The same results, saved as pictures from the notebook output.
 - Find an average for each group with `groupby` and `mean`
 
 ## How to run
-1. Download `AppleStore.csv` from the Kaggle link above.
+1. Download `AppleStore.csv` from this repository or from the Kaggle link above.
 2. Open `Apple_Store_Apps_Analysis.ipynb` in Google Colab.
 3. Upload `AppleStore.csv` in the Files panel.
 4. Click **Runtime > Run all**.
