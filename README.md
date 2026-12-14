@@ -3,7 +3,7 @@
 A small Python project where I look at apps from the Apple App Store and answer simple questions with pandas.
 
 ## Data
-Mobile App Store (7200 apps) from Kaggle:
+Kaggle dataset "Mobile App Store ( 7200 apps)":
 https://www.kaggle.com/datasets/ramamet4/app-store-apple-data-set-10k-apps
 
 I used the file `AppleStore.csv`. It is also in this repository.
@@ -27,7 +27,7 @@ The data is under the GPL 2 license. My code is under Apache 2.0.
 | Free apps | 4056 |
 
 **Top 10 genres (number of apps)**
-| Genre | Apps |
+| prime_genre | count |
 |---|---|
 | Games | 3862 |
 | Entertainment | 535 |
@@ -41,7 +41,7 @@ The data is under the GPL 2 license. My code is under Apache 2.0.
 | Music | 138 |
 
 **Top 5 free music apps (sorted by number of ratings)**
-| App | Ratings |
+| track_name | rating_count_tot |
 |---|---|
 | Pandora - Music & Radio | 1126879 |
 | Spotify Music | 878563 |
@@ -50,7 +50,7 @@ The data is under the GPL 2 license. My code is under Apache 2.0.
 | SoundCloud - Music & Audio | 135744 |
 
 **Top 5 paid apps (sorted by number of ratings)**
-| App | Price (USD) |
+| track_name | price |
 |---|---|
 | Fruit Ninja Classic | 1.99 |
 | Clear Vision (17+) | 0.99 |
@@ -58,8 +58,8 @@ The data is under the GPL 2 license. My code is under Apache 2.0.
 | Plants vs. Zombies | 0.99 |
 | Doodle Jump | 0.99 |
 
-**Top 5 genres by average rating (out of 5)**
-| Genre | Average rating |
+**Top 5 genres by average rating**
+| prime_genre | user_rating |
 |---|---|
 | Productivity | 4.005618 |
 | Music | 3.978261 |
@@ -68,7 +68,7 @@ The data is under the GPL 2 license. My code is under Apache 2.0.
 | Health & Fitness | 3.700000 |
 
 ## Result images
-The same results, saved as pictures from the notebook output.
+The same tables as above, saved as pictures.
 
 ![How many apps](images/01_how_many_apps.png)
 
